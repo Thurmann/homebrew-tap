@@ -2,28 +2,28 @@
 class Practicecli < Formula
   desc "Practice things you want to memorize, alone or in Quiz Live rooms"
   homepage "https://github.com/Thurmann/homebrew-tap"
-  version "0.15.0"
+  version "0.16.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.15.0/practicecli_0.15.0_darwin_arm64.tar.gz"
-      sha256 "ee129273166021fc8dc40ab5011187ca165dddca98ec702fab91f00df0e3ba52"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.16.0/practicecli_0.16.0_darwin_arm64.tar.gz"
+      sha256 "6727b8fd861a64862a843c6ff21978502811c5100474aaefe5441e57648bce44"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.15.0/practicecli_0.15.0_darwin_amd64.tar.gz"
-      sha256 "59c5643d8d2a77627181ada2af876c4e5f93b47f6c0bd30a17e259e2082da23f"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.16.0/practicecli_0.16.0_darwin_amd64.tar.gz"
+      sha256 "a225236d93c101cbd0b3451bcf285c68695c9db79d7554c0d91ae86d0efc3c5e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.15.0/practicecli_0.15.0_linux_arm64.tar.gz"
-      sha256 "559676380774dfbb265068f7d794b482022b342428f46873f371335304b4789f"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.16.0/practicecli_0.16.0_linux_arm64.tar.gz"
+      sha256 "695a43323580c328bec14f154f808e9457bdcc8f943758921052482963d39149"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.15.0/practicecli_0.15.0_linux_amd64.tar.gz"
-      sha256 "6c82afcea0a5570ef71a23d440ef3af296c4f1ccfd0572308de3f9101ee94a9a"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.16.0/practicecli_0.16.0_linux_amd64.tar.gz"
+      sha256 "c530e7bcdd821e79845a47be2d96b529f819c0e1bbe255adb16da2b68dd857ff"
     end
   end
 
