@@ -2,28 +2,28 @@
 class Practicecli < Formula
   desc "Practice things you want to memorize, alone or in Quiz Live rooms"
   homepage "https://github.com/Thurmann/homebrew-tap"
-  version "0.16.0"
+  version "0.17.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.16.0/practicecli_0.16.0_darwin_arm64.tar.gz"
-      sha256 "6727b8fd861a64862a843c6ff21978502811c5100474aaefe5441e57648bce44"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.0/practicecli_0.17.0_darwin_arm64.tar.gz"
+      sha256 "6393aa5816dad0aa4f36c373ba00532b3eef9ed6c7c17b9fea88c3e95a4fff9c"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.16.0/practicecli_0.16.0_darwin_amd64.tar.gz"
-      sha256 "a225236d93c101cbd0b3451bcf285c68695c9db79d7554c0d91ae86d0efc3c5e"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.0/practicecli_0.17.0_darwin_amd64.tar.gz"
+      sha256 "6950b0b6c02399441a76891f0e1a45412390d8f8abd8ae17fd07925a914e02ca"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.16.0/practicecli_0.16.0_linux_arm64.tar.gz"
-      sha256 "695a43323580c328bec14f154f808e9457bdcc8f943758921052482963d39149"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.0/practicecli_0.17.0_linux_arm64.tar.gz"
+      sha256 "4f955c8c6125c630b43de512d393c7e5c9055e796bf3b1b3a58949a8a4ae913a"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.16.0/practicecli_0.16.0_linux_amd64.tar.gz"
-      sha256 "c530e7bcdd821e79845a47be2d96b529f819c0e1bbe255adb16da2b68dd857ff"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.0/practicecli_0.17.0_linux_amd64.tar.gz"
+      sha256 "60df493190dac8df6e3fbb765f30d2762a910524617024ca563b7e3ce9b46a71"
     end
   end
 
