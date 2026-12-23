@@ -2,28 +2,28 @@
 class Practicecli < Formula
   desc "Practice things you want to memorize, alone or in Quiz Live rooms"
   homepage "https://github.com/Thurmann/homebrew-tap"
-  version "0.14.0"
+  version "0.15.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.14.0/practicecli_0.14.0_darwin_arm64.tar.gz"
-      sha256 "1f9c94be52b0ebeb0a26b9a7c0a0ad4024e941bf8fab30f855da341c6919185f"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.15.0/practicecli_0.15.0_darwin_arm64.tar.gz"
+      sha256 "ee129273166021fc8dc40ab5011187ca165dddca98ec702fab91f00df0e3ba52"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.14.0/practicecli_0.14.0_darwin_amd64.tar.gz"
-      sha256 "843fd1f7df3bbd8a1ae50b1c58fa191370d64b047971728d766ea062ff75368d"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.15.0/practicecli_0.15.0_darwin_amd64.tar.gz"
+      sha256 "59c5643d8d2a77627181ada2af876c4e5f93b47f6c0bd30a17e259e2082da23f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.14.0/practicecli_0.14.0_linux_arm64.tar.gz"
-      sha256 "f2825c6abcfce9a0d23ed0ad65a9ecd12b1c4ae6f502052062dc8436c612cefb"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.15.0/practicecli_0.15.0_linux_arm64.tar.gz"
+      sha256 "559676380774dfbb265068f7d794b482022b342428f46873f371335304b4789f"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.14.0/practicecli_0.14.0_linux_amd64.tar.gz"
-      sha256 "88d18477fb5754e944250b937e5f518e991db15c0f3b2ad353ad7f5b5c2a810d"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.15.0/practicecli_0.15.0_linux_amd64.tar.gz"
+      sha256 "6c82afcea0a5570ef71a23d440ef3af296c4f1ccfd0572308de3f9101ee94a9a"
     end
   end
 
