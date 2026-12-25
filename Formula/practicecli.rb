@@ -2,28 +2,28 @@
 class Practicecli < Formula
   desc "Practice things you want to memorize, alone or in Quiz Live rooms"
   homepage "https://github.com/Thurmann/homebrew-tap"
-  version "0.17.0"
+  version "0.17.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.0/practicecli_0.17.0_darwin_arm64.tar.gz"
-      sha256 "6393aa5816dad0aa4f36c373ba00532b3eef9ed6c7c17b9fea88c3e95a4fff9c"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.1/practicecli_0.17.1_darwin_arm64.tar.gz"
+      sha256 "49ab191509f9d7413ed4dc74e361fd8dfbd0745fd9d656c075839ab56d81f8cb"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.0/practicecli_0.17.0_darwin_amd64.tar.gz"
-      sha256 "6950b0b6c02399441a76891f0e1a45412390d8f8abd8ae17fd07925a914e02ca"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.1/practicecli_0.17.1_darwin_amd64.tar.gz"
+      sha256 "e9ff8e7a3caac6eaef52a7a0dbf5ae82d22c823c55f8644e34c2468e91db2d58"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.0/practicecli_0.17.0_linux_arm64.tar.gz"
-      sha256 "4f955c8c6125c630b43de512d393c7e5c9055e796bf3b1b3a58949a8a4ae913a"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.1/practicecli_0.17.1_linux_arm64.tar.gz"
+      sha256 "c7c099f4feb989bbc6c28f4f6b850cefd79df95aa77b25c143b26b35050d37f0"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.0/practicecli_0.17.0_linux_amd64.tar.gz"
-      sha256 "60df493190dac8df6e3fbb765f30d2762a910524617024ca563b7e3ce9b46a71"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.1/practicecli_0.17.1_linux_amd64.tar.gz"
+      sha256 "0c75969058eb29cefe291b2c024c0b4623992805d3cb1d5a802a29fcd3368a07"
     end
   end
 
