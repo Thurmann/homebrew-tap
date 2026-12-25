@@ -2,28 +2,28 @@
 class Practicecli < Formula
   desc "Practice things you want to memorize, alone or in Quiz Live rooms"
   homepage "https://github.com/Thurmann/homebrew-tap"
-  version "0.17.1"
+  version "0.18.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.1/practicecli_0.17.1_darwin_arm64.tar.gz"
-      sha256 "49ab191509f9d7413ed4dc74e361fd8dfbd0745fd9d656c075839ab56d81f8cb"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.18.0/practicecli_0.18.0_darwin_arm64.tar.gz"
+      sha256 "e9a59f9bc42241fe964051b0476cfd54b1e648216ae2f6ee8e185d601b5c7356"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.1/practicecli_0.17.1_darwin_amd64.tar.gz"
-      sha256 "e9ff8e7a3caac6eaef52a7a0dbf5ae82d22c823c55f8644e34c2468e91db2d58"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.18.0/practicecli_0.18.0_darwin_amd64.tar.gz"
+      sha256 "b46e8e7a81fea860848e991c62282fa68c64f4e173cd68f871a644b33b378241"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.1/practicecli_0.17.1_linux_arm64.tar.gz"
-      sha256 "c7c099f4feb989bbc6c28f4f6b850cefd79df95aa77b25c143b26b35050d37f0"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.18.0/practicecli_0.18.0_linux_arm64.tar.gz"
+      sha256 "0c7820088bcb2ee5305098e5641d73c7b78121b6a65e1f4faac9980adf4d7db6"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.17.1/practicecli_0.17.1_linux_amd64.tar.gz"
-      sha256 "0c75969058eb29cefe291b2c024c0b4623992805d3cb1d5a802a29fcd3368a07"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.18.0/practicecli_0.18.0_linux_amd64.tar.gz"
+      sha256 "7dbe4793eb8f44931d9fcda2c592de9a2846c0bf9e8041d6a3abe3f47a49a6d9"
     end
   end
 
