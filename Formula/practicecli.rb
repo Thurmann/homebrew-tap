@@ -2,28 +2,28 @@
 class Practicecli < Formula
   desc "Practice things you want to memorize, alone or in Quiz Live rooms"
   homepage "https://github.com/Thurmann/homebrew-tap"
-  version "0.19.1"
+  version "0.20.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.1/practicecli_0.19.1_darwin_arm64.tar.gz"
-      sha256 "945c18119d16ade09bb2ea558e63b0e7fc89f3b8110b9a02595d33d55bdac40d"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.20.0/practicecli_0.20.0_darwin_arm64.tar.gz"
+      sha256 "4c5facb01658ea4fe20229ba91599c1850c9b579af92151636f2bb3064d98aad"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.1/practicecli_0.19.1_darwin_amd64.tar.gz"
-      sha256 "300610d80467457b84e4384f19b49c4b7b33db9bcd04525bff5ca1563b6b3839"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.20.0/practicecli_0.20.0_darwin_amd64.tar.gz"
+      sha256 "bf9f30e22a7441cca97a8a75e48669f954ba31db197104efcb3cab5fc2d6dd4b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.1/practicecli_0.19.1_linux_arm64.tar.gz"
-      sha256 "692752e1e065f807b96f72a55383e4daa9940335cb23b67bfbe482a6c29f5677"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.20.0/practicecli_0.20.0_linux_arm64.tar.gz"
+      sha256 "8d9a7bb1e60bfbdcb00f3895ab6413090a257791b31eaf065ca29bb15218596e"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.1/practicecli_0.19.1_linux_amd64.tar.gz"
-      sha256 "dc3fd7c5bd6baffafbe8d7bc9ebb83172aacfe892975a69268c522a4d057dea4"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.20.0/practicecli_0.20.0_linux_amd64.tar.gz"
+      sha256 "e936dc6051aac5a28373de842216076cca5d3122c34f4a6fc53c2d8a14daa309"
     end
   end
 
