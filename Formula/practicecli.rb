@@ -2,28 +2,28 @@
 class Practicecli < Formula
   desc "Practice things you want to memorize, alone or in Quiz Live rooms"
   homepage "https://github.com/Thurmann/homebrew-tap"
-  version "0.18.0"
+  version "0.19.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.18.0/practicecli_0.18.0_darwin_arm64.tar.gz"
-      sha256 "e9a59f9bc42241fe964051b0476cfd54b1e648216ae2f6ee8e185d601b5c7356"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.0/practicecli_0.19.0_darwin_arm64.tar.gz"
+      sha256 "cac50bc748934e8f11d9d187997f1c80d9867c666498e3bf37f075d376e7930f"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.18.0/practicecli_0.18.0_darwin_amd64.tar.gz"
-      sha256 "b46e8e7a81fea860848e991c62282fa68c64f4e173cd68f871a644b33b378241"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.0/practicecli_0.19.0_darwin_amd64.tar.gz"
+      sha256 "edc77e6c46e8464c3f379476cb537b7e2f02f3a94a6dc0228b22c7b1fb785bf8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.18.0/practicecli_0.18.0_linux_arm64.tar.gz"
-      sha256 "0c7820088bcb2ee5305098e5641d73c7b78121b6a65e1f4faac9980adf4d7db6"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.0/practicecli_0.19.0_linux_arm64.tar.gz"
+      sha256 "4721767fb68369b999cb39b6fcf7b0923dfe81bce7e89e8053feb55a7b099c44"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.18.0/practicecli_0.18.0_linux_amd64.tar.gz"
-      sha256 "7dbe4793eb8f44931d9fcda2c592de9a2846c0bf9e8041d6a3abe3f47a49a6d9"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.0/practicecli_0.19.0_linux_amd64.tar.gz"
+      sha256 "f8e566fbbed5f7f1020661a617dadae6f32752ab4af673bc9c8580b5f1728232"
     end
   end
 
