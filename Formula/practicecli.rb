@@ -2,28 +2,28 @@
 class Practicecli < Formula
   desc "Practice things you want to memorize, alone or in Quiz Live rooms"
   homepage "https://github.com/Thurmann/homebrew-tap"
-  version "0.19.0"
+  version "0.19.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.0/practicecli_0.19.0_darwin_arm64.tar.gz"
-      sha256 "cac50bc748934e8f11d9d187997f1c80d9867c666498e3bf37f075d376e7930f"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.1/practicecli_0.19.1_darwin_arm64.tar.gz"
+      sha256 "945c18119d16ade09bb2ea558e63b0e7fc89f3b8110b9a02595d33d55bdac40d"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.0/practicecli_0.19.0_darwin_amd64.tar.gz"
-      sha256 "edc77e6c46e8464c3f379476cb537b7e2f02f3a94a6dc0228b22c7b1fb785bf8"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.1/practicecli_0.19.1_darwin_amd64.tar.gz"
+      sha256 "300610d80467457b84e4384f19b49c4b7b33db9bcd04525bff5ca1563b6b3839"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.0/practicecli_0.19.0_linux_arm64.tar.gz"
-      sha256 "4721767fb68369b999cb39b6fcf7b0923dfe81bce7e89e8053feb55a7b099c44"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.1/practicecli_0.19.1_linux_arm64.tar.gz"
+      sha256 "692752e1e065f807b96f72a55383e4daa9940335cb23b67bfbe482a6c29f5677"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.0/practicecli_0.19.0_linux_amd64.tar.gz"
-      sha256 "f8e566fbbed5f7f1020661a617dadae6f32752ab4af673bc9c8580b5f1728232"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.19.1/practicecli_0.19.1_linux_amd64.tar.gz"
+      sha256 "dc3fd7c5bd6baffafbe8d7bc9ebb83172aacfe892975a69268c522a4d057dea4"
     end
   end
 
