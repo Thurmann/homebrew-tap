@@ -2,28 +2,28 @@
 class Practicecli < Formula
   desc "Practice things you want to memorize, alone or in Quiz Live rooms"
   homepage "https://github.com/Thurmann/homebrew-tap"
-  version "0.22.0"
+  version "0.23.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.22.0/practicecli_0.22.0_darwin_arm64.tar.gz"
-      sha256 "76f61ae14d2ab677741461ceb52c34c908a1e74c00792a09508c81c4c907dfd7"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.23.0/practicecli_0.23.0_darwin_arm64.tar.gz"
+      sha256 "5b7d3730bb3ae3471423469bc10ad7bf251470b391bd32c4cd1d0b6110d465a8"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.22.0/practicecli_0.22.0_darwin_amd64.tar.gz"
-      sha256 "b90816d45ea4d7b7417a949c6c69103981c66d2ab2dd32f3a8fc230bf7d37bcc"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.23.0/practicecli_0.23.0_darwin_amd64.tar.gz"
+      sha256 "adc6dff69aafa856f750631d581944056bdc416b72c3a5a6e4a1e6a548de41bc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.22.0/practicecli_0.22.0_linux_arm64.tar.gz"
-      sha256 "230476f9e2f4af10c482680b9951dafad50ea1bc2c0f9e9b1b5c356db7f6e277"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.23.0/practicecli_0.23.0_linux_arm64.tar.gz"
+      sha256 "cbdc688cb591de91e101954701ec7809ff0b7ef0449ef697a9fd1748fef770e0"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.22.0/practicecli_0.22.0_linux_amd64.tar.gz"
-      sha256 "39d6f87825e35e12cd6e4d9b049e78111f7fb9d98da02af3bb83d78c27f7bbc9"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.23.0/practicecli_0.23.0_linux_amd64.tar.gz"
+      sha256 "e0113dcacceda30b1fd8b5621f7bb17b922ed7a7aae390e1390e0ee621d9c12e"
     end
   end
 
