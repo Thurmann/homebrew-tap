@@ -2,28 +2,28 @@
 class Practicecli < Formula
   desc "Practice things you want to memorize, alone or in Quiz Live rooms"
   homepage "https://github.com/Thurmann/homebrew-tap"
-  version "0.21.0"
+  version "0.22.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.21.0/practicecli_0.21.0_darwin_arm64.tar.gz"
-      sha256 "275c2cabb7e0c943ab076710cefe05aed5137ea7cda1f5b34c41cb3988b2a2af"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.22.0/practicecli_0.22.0_darwin_arm64.tar.gz"
+      sha256 "76f61ae14d2ab677741461ceb52c34c908a1e74c00792a09508c81c4c907dfd7"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.21.0/practicecli_0.21.0_darwin_amd64.tar.gz"
-      sha256 "d274e34037c3195921a3724dadbff5212c3a719b029c69c989578f54f4cf9d1e"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.22.0/practicecli_0.22.0_darwin_amd64.tar.gz"
+      sha256 "b90816d45ea4d7b7417a949c6c69103981c66d2ab2dd32f3a8fc230bf7d37bcc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.21.0/practicecli_0.21.0_linux_arm64.tar.gz"
-      sha256 "937b9fc26898271de863270f560e912623989831d7dd25544d0852d9c52de7ce"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.22.0/practicecli_0.22.0_linux_arm64.tar.gz"
+      sha256 "230476f9e2f4af10c482680b9951dafad50ea1bc2c0f9e9b1b5c356db7f6e277"
     end
     on_intel do
-      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.21.0/practicecli_0.21.0_linux_amd64.tar.gz"
-      sha256 "ae686fc09dc0b6a8b9bd73fe03624ac3f5e51c850e5ef08a857c3240e1fd5553"
+      url "https://github.com/Thurmann/homebrew-tap/releases/download/practicecli-v0.22.0/practicecli_0.22.0_linux_amd64.tar.gz"
+      sha256 "39d6f87825e35e12cd6e4d9b049e78111f7fb9d98da02af3bb83d78c27f7bbc9"
     end
   end
 
